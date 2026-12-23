@@ -17,7 +17,7 @@ export const DEFAULT_SETTINGS: StorefrontSettings = {
   announcementEnabled: true,
   heroTitle: 'Longoz Ormanlarından Sofranıza, Doğanın Saf Lezzeti.',
   heroSubtitle:
-    'Anadolu’nun farklı coğrafyalarından özenle seçilen ham bal ve arı ürünlerini keşfedin. Her hasadın hikâyesi, her ürünün kendine ait bir kimliği var.',
+    'Kırklareli ilinin İğneada beldesinde yer alan Longoz ormanlarından özenle seçilen ham bal ve arı ürünlerini keşfedin. Her hasadın hikâyesi, her ürünün kendine ait bir kimliği var.',
   storyTitle: 'Bir Kavanozdan Fazlası: Doğanın Emeğine Saygı.',
   storyBody:
     'Anadolu’nun yüksek yaylalarında ve orman ekosistemlerinde üretici ortaklarımızla birlikte çalışıyor; doğanın mevsimsel ritmine saygılı, ısıl işlem görmemiş ve izlenebilir hasatları doğrudan sofranıza ulaştırıyoruz.',
