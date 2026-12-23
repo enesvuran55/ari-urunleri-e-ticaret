@@ -1,0 +1,214 @@
+{
+  "entities": {
+    "AdminUser": {
+      "title": "AdminUser",
+      "description": "Authorized administrator identity record.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "email": { "type": "string", "format": "email", "maxLength": 200 }
+      },
+      "required": ["uid", "email"]
+    },
+    "StorefrontSettings": {
+      "title": "StorefrontSettings",
+      "description": "Manageable storefront announcement bar, hero copy, and story content.",
+      "type": "object",
+      "properties": {
+        "announcementText": { "type": "string", "maxLength": 240 },
+        "announcementEnabled": { "type": "boolean" },
+        "heroTitle": { "type": "string", "maxLength": 160 },
+        "heroSubtitle": { "type": "string", "maxLength": 400 },
+        "storyTitle": { "type": "string", "maxLength": 160 },
+        "storyBody": { "type": "string", "maxLength": 1200 },
+        "freeShippingThreshold": { "type": "number" },
+        "standardShippingFee": { "type": "number" },
+        "contactEmail": { "type": "string", "maxLength": 160 },
+        "contactPhone": { "type": "string", "maxLength": 40 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["announcementText", "announcementEnabled", "heroTitle", "heroSubtitle", "storyTitle", "storyBody", "freeShippingThreshold", "standardShippingFee"]
+    },
+    "Product": {
+      "title": "Product",
+      "description": "Catalog product item for Kovan & Öz.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "name": { "type": "string", "minLength": 2, "maxLength": 140 },
+        "category": { "type": "string", "enum": ["ham-bal", "propolis", "ari-sutu", "polen", "perga", "setler"] },
+        "description": { "type": "string", "maxLength": 2000 },
+        "price": { "type": "number" },
+        "compareAtPrice": { "type": "number" },
+        "netWeight": { "type": "string", "maxLength": 60 },
+        "stock": { "type": "number" },
+        "sku": { "type": "string", "maxLength": 64 },
+        "region": { "type": "string", "maxLength": 120 },
+        "altitude": { "type": "string", "maxLength": 60 },
+        "harvestYear": { "type": "number" },
+        "batchCode": { "type": "string", "maxLength": 64 },
+        "imageUrl": { "type": "string", "maxLength": 1000 },
+        "published": { "type": "boolean" },
+        "featured": { "type": "boolean" },
+        "isDemoData": { "type": "boolean" },
+        "seoTitle": { "type": "string", "maxLength": 120 },
+        "seoDescription": { "type": "string", "maxLength": 260 },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["name", "category", "price", "netWeight", "stock", "sku", "region", "harvestYear", "batchCode", "imageUrl", "published"]
+    },
+    "LabReport": {
+      "title": "LabReport",
+      "description": "Batch-linked laboratory purity analysis record.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "batchCode": { "type": "string", "maxLength": 64 },
+        "laboratory": { "type": "string", "maxLength": 180 },
+        "accreditationCode": { "type": "string", "maxLength": 80 },
+        "analysisDate": { "type": "string", "maxLength": 60 },
+        "hmf": { "type": "string", "maxLength": 40 },
+        "diastase": { "type": "string", "maxLength": 40 },
+        "proline": { "type": "string", "maxLength": 40 },
+        "moisture": { "type": "string", "maxLength": 40 },
+        "deltaC13": { "type": "string", "maxLength": 40 },
+        "pdfUrl": { "type": "string", "maxLength": 1000 },
+        "summaryNote": { "type": "string", "maxLength": 1000 },
+        "verified": { "type": "boolean" },
+        "isDemoSample": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "batchCode", "laboratory", "analysisDate", "verified"]
+    },
+    "Region": {
+      "title": "Region",
+      "description": "Regional harvest story entry.",
+      "type": "object",
+      "properties": {
+        "name": { "type": "string", "maxLength": 120 },
+        "altitude": { "type": "string", "maxLength": 60 },
+        "flora": { "type": "string", "maxLength": 200 },
+        "harvestPeriod": { "type": "string", "maxLength": 80 },
+        "productType": { "type": "string", "maxLength": 120 },
+        "story": { "type": "string", "maxLength": 1000 },
+        "imageUrl": { "type": "string", "maxLength": 1000 }
+      },
+      "required": ["name", "altitude", "flora", "harvestPeriod", "productType", "story"]
+    },
+    "Coupon": {
+      "title": "Coupon",
+      "description": "Promotional discount code definition.",
+      "type": "object",
+      "properties": {
+        "code": { "type": "string", "minLength": 2, "maxLength": 32, "pattern": "^[A-Z0-9_\\-]+$" },
+        "discountType": { "type": "string", "enum": ["percent", "fixed"] },
+        "value": { "type": "number" },
+        "minCartAmount": { "type": "number" },
+        "startDate": { "type": "string", "maxLength": 32 },
+        "endDate": { "type": "string", "maxLength": 32 },
+        "active": { "type": "boolean" }
+      },
+      "required": ["code", "discountType", "value", "minCartAmount", "active"]
+    },
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated customer profile document.",
+      "type": "object",
+      "properties": {
+        "uid": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "displayName": { "type": "string", "maxLength": 120 },
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uid", "displayName", "email"]
+    },
+    "Address": {
+      "title": "Address",
+      "description": "Saved customer delivery address.",
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "maxLength": 60 },
+        "recipientName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "city": { "type": "string", "maxLength": 80 },
+        "district": { "type": "string", "maxLength": 80 },
+        "postalCode": { "type": "string", "maxLength": 16 },
+        "addressLine": { "type": "string", "maxLength": 400 }
+      },
+      "required": ["title", "recipientName", "phone", "city", "district", "addressLine"]
+    },
+    "Order": {
+      "title": "Order",
+      "description": "Customer order record.",
+      "type": "object",
+      "properties": {
+        "orderNumber": { "type": "string", "maxLength": 32 },
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "status": {
+          "type": "string",
+          "enum": ["yeni_siparis", "odeme_bekleniyor", "odeme_alindi", "hazirlaniyor", "kargoya_verildi", "teslim_edildi", "iptal_edildi", "iade_edildi"]
+        },
+        "customerName": { "type": "string", "maxLength": 120 },
+        "phone": { "type": "string", "maxLength": 32 },
+        "email": { "type": "string", "maxLength": 200 },
+        "city": { "type": "string", "maxLength": 80 },
+        "district": { "type": "string", "maxLength": 80 },
+        "address": { "type": "string", "maxLength": 500 },
+        "postalCode": { "type": "string", "maxLength": 16 },
+        "paymentMethod": { "type": "string", "enum": ["demo_card", "transfer", "cod"] },
+        "shippingMethod": { "type": "string", "enum": ["standard", "cold_chain"] },
+        "trackingNumber": { "type": "string", "maxLength": 80 },
+        "couponCode": { "type": "string", "maxLength": 32 },
+        "subtotal": { "type": "number" },
+        "discountAmount": { "type": "number" },
+        "shippingFee": { "type": "number" },
+        "total": { "type": "number" },
+        "createdAt": { "type": "string", "format": "date-time" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["orderNumber", "userId", "status", "customerName", "phone", "email", "city", "address", "paymentMethod", "subtotal", "shippingFee", "total"]
+    },
+    "Review": {
+      "title": "Review",
+      "description": "Verified customer product review.",
+      "type": "object",
+      "properties": {
+        "productId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "userId": { "type": "string", "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "authorName": { "type": "string", "maxLength": 80 },
+        "rating": { "type": "number" },
+        "comment": { "type": "string", "maxLength": 800 },
+        "approved": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["productId", "userId", "authorName", "rating", "comment", "approved"]
+    },
+    "NewsletterSubscriber": {
+      "title": "NewsletterSubscriber",
+      "description": "Newsletter subscription with KVKK consent.",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string", "format": "email", "maxLength": 200 },
+        "kvkkAccepted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["email", "kvkkAccepted"]
+    }
+  },
+  "firestore": {
+    "/admins/{uid}": { "schema": { "$ref": "#/entities/AdminUser" }, "description": "Administrator allowlist." },
+    "/settings/{docId}": { "schema": { "$ref": "#/entities/StorefrontSettings" }, "description": "Manageable storefront settings." },
+    "/products/{productId}": { "schema": { "$ref": "#/entities/Product" }, "description": "Storefront products." },
+    "/labReports/{reportId}": { "schema": { "$ref": "#/entities/LabReport" }, "description": "Laboratory analysis reports." },
+    "/regions/{regionId}": { "schema": { "$ref": "#/entities/Region" }, "description": "Regional harvest origins." },
+    "/coupons/{couponId}": { "schema": { "$ref": "#/entities/Coupon" }, "description": "Discount coupon codes." },
+    "/users/{uid}": { "schema": { "$ref": "#/entities/UserProfile" }, "description": "Private customer profiles." },
+    "/users/{uid}/addresses/{addressId}": { "schema": { "$ref": "#/entities/Address" }, "description": "Customer address book." },
+    "/users/{uid}/favorites/{productId}": { "schema": "object", "description": "Customer favorites." },
+    "/orders/{orderId}": { "schema": { "$ref": "#/entities/Order" }, "description": "Customer orders." },
+    "/reviews/{reviewId}": { "schema": { "$ref": "#/entities/Review" }, "description": "Customer product reviews." },
+    "/newsletter/{subscriberId}": { "schema": { "$ref": "#/entities/NewsletterSubscriber" }, "description": "Newsletter subscribers." }
+  }
+}

@@ -1,0 +1,130 @@
+@import "tailwindcss";
+
+@theme {
+  --color-accent: #d9822b;
+  --color-light-primary: #033621;
+  --color-light-on-primary: #ffffff;
+  --color-light-primary-container: #1f4d36;
+  --color-light-on-primary-container: #8dbd9f;
+  --color-light-secondary: #8f4e00;
+  --color-light-on-secondary: #ffffff;
+  --color-light-secondary-container: #fea047;
+  --color-light-on-secondary-container: #6d3a00;
+  --color-light-tertiary: #4d2024;
+  --color-light-on-tertiary: #ffffff;
+  --color-light-tertiary-container: #683639;
+  --color-light-on-tertiary-container: #e5a0a3;
+  --color-light-error: #ba1a1a;
+  --color-light-on-error: #ffffff;
+  --color-light-error-container: #ffdad6;
+  --color-light-on-error-container: #93000a;
+  --color-light-background: #fcf9f4;
+  --color-light-on-background: #1c1c19;
+  --color-light-surface: #fcf9f4;
+  --color-light-surface-dim: #dcdad5;
+  --color-light-surface-bright: #fcf9f4;
+  --color-light-surface-container-lowest: #ffffff;
+  --color-light-surface-container-low: #f6f3ee;
+  --color-light-surface-container: #f0ede9;
+  --color-light-surface-container-high: #ebe8e3;
+  --color-light-surface-container-highest: #e5e2dd;
+  --color-light-on-surface: #1c1c19;
+  --color-light-surface-variant: #dde5dd;
+  --color-light-on-surface-variant: #414943;
+  --color-light-outline: #717972;
+  --color-light-outline-variant: #c0c9c1;
+  --color-light-inverse-surface: #31302d;
+  --color-light-inverse-on-surface: #f3f0eb;
+  --color-light-inverse-primary: #a0d2b3;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-headline: "Playfair Display", Georgia, serif;
+  --font-title: "Poppins", system-ui, sans-serif;
+  --font-body: "Poppins", system-ui, sans-serif;
+  --font-label: "Poppins", system-ui, sans-serif;
+  --font-mono: "Source Code Pro", ui-monospace, monospace;
+
+  --radius-sm: 2px;
+  --radius-DEFAULT: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    overflow-x: hidden;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0.9;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes toastEnter {
+  from {
+    opacity: 0;
+    transform: translateY(-8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-drawer-in {
+  animation: slideInRight 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.animate-fade-in {
+  animation: fadeIn 180ms ease-out;
+}
+
+.animate-toast-in {
+  animation: toastEnter 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-drawer-in,
+  .animate-fade-in,
+  .animate-toast-in {
+    animation: none;
+  }
+}

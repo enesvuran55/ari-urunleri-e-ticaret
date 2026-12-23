@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /hesabim
+Disallow: /odeme
+
+Sitemap: https://kovanoz.com/sitemap.xml

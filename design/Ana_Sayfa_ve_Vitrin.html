@@ -1,0 +1,548 @@
+<!DOCTYPE html><html lang="tr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kovan &amp; Öz — Doğal Ham Bal ve Arı Ürünleri</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="5cbabe89a2ee1e27===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'accent': '#D9822B',
+        'light-primary': '#033621',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#1F4D36',
+        'light-on-primary-container': '#8DBD9F',
+        'light-secondary': '#8F4E00',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEA047',
+        'light-on-secondary-container': '#6D3A00',
+        'light-tertiary': '#4D2024',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#683639',
+        'light-on-tertiary-container': '#E5A0A3',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF9F4',
+        'light-on-background': '#1C1C19',
+        'light-surface': '#FCF9F4',
+        'light-surface-dim': '#DCDAD5',
+        'light-surface-bright': '#FCF9F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F3EE',
+        'light-surface-container': '#F0EDE9',
+        'light-surface-container-high': '#EBE8E3',
+        'light-surface-container-highest': '#E5E2DD',
+        'light-on-surface': '#1C1C19',
+        'light-surface-variant': '#DDE5DD',
+        'light-on-surface-variant': '#414943',
+        'light-outline': '#717972',
+        'light-outline-variant': '#C0C9C1',
+        'light-inverse-surface': '#31302D',
+        'light-inverse-on-surface': '#F3F0EB',
+        'light-inverse-primary': '#A0D2B3',
+        'dark-primary': '#A0D2B3',
+        'dark-on-primary': '#053823',
+        'dark-primary-container': '#1F4D36',
+        'dark-on-primary-container': '#8DBD9F',
+        'dark-secondary': '#FFB77A',
+        'dark-on-secondary': '#4C2700',
+        'dark-secondary-container': '#AC5E00',
+        'dark-on-secondary-container': '#FFF7F3',
+        'dark-tertiary': '#FBB4B7',
+        'dark-on-tertiary': '#502226',
+        'dark-tertiary-container': '#683639',
+        'dark-on-tertiary-container': '#E5A0A3',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#131411',
+        'dark-on-background': '#E5E2DD',
+        'dark-surface': '#131411',
+        'dark-surface-dim': '#131411',
+        'dark-surface-bright': '#3A3936',
+        'dark-surface-container-lowest': '#0E0E0C',
+        'dark-surface-container-low': '#1C1C19',
+        'dark-surface-container': '#20201D',
+        'dark-surface-container-high': '#2A2A27',
+        'dark-surface-container-highest': '#353532',
+        'dark-on-surface': '#E5E2DD',
+        'dark-surface-variant': '#414943',
+        'dark-on-surface-variant': '#C0C9C1',
+        'dark-outline': '#8B938C',
+        'dark-outline-variant': '#414943',
+        'dark-inverse-surface': '#E5E2DD',
+        'dark-inverse-on-surface': '#31302D',
+        'dark-inverse-primary': '#3A674F',
+      },
+      borderRadius: {
+        'sm': '2px',
+        'DEFAULT': '4px',
+        'md': '6px',
+        'lg': '8px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Playfair Display"', 'sans-serif'],
+        'headline': ['"Playfair Display"', 'sans-serif'],
+        'title': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '54px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-md': ['26px', { lineHeight: '32px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Üst Bilgi ve Navigasyon -->
+    <header class="sticky top-0 z-30 bg-light-surface border-b border-light-outline-variant">
+      <div class="w-full mx-auto px-gutter-md lg:px-section h-20 flex items-center justify-between gap-gutter-lg">
+        <a href="#" class="flex items-center gap-gutter-sm text-light-primary focus-visible:outline focus-visible:outline-2 focus-visible:outline-light-primary rounded">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">hive</span>
+          <span class="font-headline text-headline-md tracking-tight text-light-on-surface" data-design-text-token="headline-md">Kovan &amp; Öz</span>
+        </a>
+
+        <nav aria-label="Ana menü" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#vitrin" class="font-label text-label-lg text-light-primary border-b-2 border-light-primary py-1" data-design-text-token="label-lg">Bal Çeşitleri</a>
+          <a href="#vitrin" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Arı Ürünleri</a>
+          <a href="#analiz" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Analiz Raporları</a>
+          <a href="#hikayemiz" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface transition-colors duration-state-change" data-design-text-token="label-lg">Hikayemiz</a>
+        </nav>
+
+        <div class="flex items-center gap-gutter-md">
+          <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" id="cart-button" aria-label="Sepet, 2 ürün" class="relative inline-flex items-center justify-center w-10 h-10 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+            <span data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" aria-hidden="true" id="cart-count-badge" class="absolute -top-2 -right-2 inline-flex items-center justify-center min-w-[20px] h-5 px-1.5 rounded-full bg-light-secondary text-light-on-secondary font-label text-label-sm tabular-nums">
+              <span data-design-text-token="label-sm" id="cart-count-text">2</span>
+            </span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Tam Genişlik Atmosferik Hero ve Entegre Hasat Arama -->
+      <section class="relative bg-light-primary text-light-on-primary overflow-hidden border-b border-light-outline-variant">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrApOQ36oSh3mRfKNEkj65aCaXjZ0zJv-3s7vEFMyQp91toonImqTKmmsfqXqnn6PaR-x0jxlVDXMxOmhzhZl0l5gV1j1OPKaltPtoZwYBQJbuDOAYaeFj1LWzCEhFthHD3YfjIxuiCvs-UWYxoARGt1wgVd5qzNoz2g3FZzQYl6F7ZBBOW31zX0eCc0_u0r2m4mICzdpIdrd_QSXzGCThVwd3GUKobFI0EEWPik-qqR956d7dUI1BgMwl0pbw" alt="Doğal petekten süzülen ham Anadolu balı" class="absolute inset-0 w-full h-full object-cover object-center opacity-45" data-stitch-original-src="15bc421596288b1e===../../images/hero_apiary_harvest.jpg">
+        <div class="absolute inset-0 bg-gradient-to-b from-light-primary/80 via-light-primary/80 to-light-primary/75"></div>
+
+        <div class="relative z-10 w-full mx-auto px-gutter-md lg:px-section py-section">
+          <div class="max-w-4xl mx-auto flex flex-col items-center text-center gap-gutter-lg">
+            <div class="inline-flex items-center gap-gutter-sm self-center px-3 py-1.5 rounded-sm bg-light-primary-container border border-light-on-primary-container/30">
+              <span class="material-symbols-outlined text-label-lg text-light-on-primary-container" aria-hidden="true">verified</span>
+              <span class="font-label text-label-md text-light-on-primary" data-design-text-token="label-md">TÜRKAK Akredite Analiz · Her kavanozda parti kodu</span>
+            </div>
+
+            <h1 class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance" data-design-text-token="display-lg">Longoz Ormanlarından Sofranıza<br class="hidden md:inline"> Meşe ve Sarmaşık Balı</h1>
+
+            <p class="font-body text-body-lg text-light-on-primary/90 max-w-prose mx-auto text-pretty" data-design-text-token="body-lg">
+              Isıl işlem görmemiş, filtre edilmemiş ve her partisi bağımsız laboratuvarlarda HMF, diastaz ve prolin testlerinden geçmiş saf arı ürünleri.
+            </p>
+
+            <!-- Entegre Hasat Arama Çubuğu -->
+            <div class="w-full max-w-xl mx-auto pt-gutter-xs">
+              <!-- COMPONENT: searchbar-standard -->
+              <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" id="hero-search-form" class="flex items-center w-full rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden focus-within:border-accent">
+                <input id="search-input-01" type="search" aria-label="Ürün, yöre veya parti numarası ara" placeholder="Meşe ve sarmaşık balı, propolis veya parti no (ör. AR-2026)..." class="w-full border-0 bg-transparent px-gutter-md py-3.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+                <button type="submit" aria-label="Hasat ara" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-lg py-3.5 bg-light-secondary text-light-on-secondary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-secondary-container hover:text-light-on-secondary-container">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">search</span>
+                  <span data-design-text-token="label-lg">Ara</span>
+                </button>
+              </form>
+            </div>
+
+            <!-- Hızlı Kategori Filtreleri -->
+            
+          </div>
+        </div>
+      </section>
+
+      <!-- Asimetrik Öne Çıkan Kavanoz Vitrini (Hasat + Canlı Laboratuvar Kartı) -->
+      <section id="analiz" class="w-full mx-auto px-gutter-md lg:px-section py-section border-b border-light-outline-variant">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+          <div class="lg:col-span-5">
+            <div class="rounded border border-light-outline-variant bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrA7z9JUWmX-3GGh_NSgRSoiDnTa3jPV8Au9qdYR_zg8C4rhVR-jzZ8VIKyVgN1tw2HUiOqUJGuFAWf1W6peXg3YgdCnpkl0wvJCb9AGvq6muBWBNIZf0U7Hx7y5csPmBGZeAKLW5sdh9mhsXUS0Scigp_YCVE5Hg3wTTw4Xdlk-_LuX-urPtXoHAxTSXeLVauv_gnIv7DjwmD6nrJm62hRpfacPiDhKOvEiyY5n9QUdfxv-boTpmanLzsnnIuGb" alt="Artvin Borçka Kestane Ham Balı cam kavanoz" class="w-full aspect-[4/3] object-cover" data-stitch-original-src="f1eff6f28a0f4dad===../../images/featured_chestnut_jar.jpg">
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 flex flex-col gap-gutter-lg">
+            <div class="flex flex-wrap items-center gap-gutter-sm">
+              <!-- COMPONENT: badge-status -->
+              <span data-component-id="badge-status" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center gap-gutter-xs px-2.5 py-1 rounded-sm bg-light-surface-variant text-light-on-surface-variant font-label text-label-md">
+                <span class="material-symbols-outlined text-label-lg text-light-primary" aria-hidden="true">verified</span>
+                <span data-design-text-token="label-md">2026 Sınırlı Hasat · 1.450 m Rakım</span>
+              </span>
+              <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Parti: AR-2026-112</span>
+            </div>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Kırklareli Longoz Meşe ve Sarmaşık Balı
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Karadeniz’in el değmemiş meşe ormanlarından tek seferde alınan, koyu renkli ve yoğun aromalı ham hasat.
+              </p>
+            </div>
+
+            <!-- Laboratuvar Şeffaflık Kartı -->
+            <!-- COMPONENT: card-elevated -->
+            <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded border border-light-outline-variant bg-light-surface-container-lowest p-gutter-lg flex flex-col gap-gutter-md">
+              <header class="flex items-center justify-between gap-gutter-md border-b border-light-outline-variant pb-gutter-sm">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Akredite Laboratuvar Analiz Özeti</h3>
+                <span class="font-mono text-mono-md text-light-primary tabular-nums" data-design-text-token="mono-md">Delta C13: -26,1‰</span>
+              </header>
+              <div class="grid grid-cols-2 sm:grid-cols-4 gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">HMF Değeri</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">2,8 mg/kg</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Diastaz Sayısı</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">28,4</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Prolin</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">810 mg/kg</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">Nem Oranı</span>
+                  <span class="font-mono text-mono-md text-light-on-surface tabular-nums" data-design-text-token="mono-md">%16,4</span>
+                </div>
+              </div>
+            </article>
+
+            <div class="flex flex-wrap items-center gap-gutter-lg pt-gutter-xs">
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface-variant" data-design-text-token="label-md">450 g Cam Kavanoz</span>
+                <span class="font-title text-headline-md text-light-on-surface tabular-nums" data-design-text-token="headline-md">₺1500,00</span>
+              </div>
+
+              <!-- COMPONENT: button-with-icon -->
+              <button data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" type="button" data-add-to-cart="Artvin Borçka Kestane Ham Balı" class="add-to-cart-btn inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_shopping_cart</span>
+                <span data-design-text-token="label-lg">Sepete Ekle</span>
+              </button>
+
+              <!-- COMPONENT: button-secondary -->
+              <button data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-lg py-3 rounded border border-light-outline-variant bg-light-surface-container-lowest text-light-on-surface font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-surface-container focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span data-design-text-token="label-lg">Analiz Raporunu İncele</span>
+              </button>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      <!-- Çok Tercih Edilen Hasatlar Vitrini -->
+      <section id="vitrin" class="w-full mx-auto px-gutter-md lg:px-section py-section border-b border-light-outline-variant">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md mb-gutter-xl">
+          <div class="flex flex-col gap-gutter-xs">
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Çok Tercih Edilen Hasatlar
+            </h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Her ürün kendi hasat dönemi, rakımı ve laboratuvar saflık değerleriyle sunulur.
+            </p>
+          </div>
+          <span id="product-count-label" class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">0 ürün gösteriliyor</span>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Ürün 1: Ham Çiçek Balı -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="bal" data-title="Hakkari Yüksek Yayla Ham Çiçek Balı" class="product-card rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change ease-state-change hover:border-light-primary" hidden>
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBl3X8K59D0PyP6LEaVkMMoToVKvBFLVDKW_fArA7s8WHbNSJKTnVzUVXDWDiDMYP7W3KBCraTLYqaX4bCvhFQiMBG786H2SHEAI6XZ_gTt-EG7qURu2FnbZ1MiiarObuhjhmjXL3Klb2437rO-VC8wl5Cvgh7_zr0tFfCIM6X-oF_7dU-J0-gbnuwn19t-w2tT2k1DImvbYFlRqKDXX9d4Uun6aCU9EwhXmcjWTeE2PY04OB2rPzqySvXXwuFSzA" alt="Hakkari Yüksek Yayla Ham Çiçek Balı" class="w-full h-full object-cover" data-stitch-original-src="ad9d0a0b2b7ac0eb===../../images/product_highland_honey.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">HMF 3,2 · 2.100 m</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Hakkari Yüksek Yayla Ham Çiçek Balı</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">450 g · Çok Çiçekli Ham Bal</p>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+              <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₺640,00</span>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-add-to-cart="Hakkari Yüksek Yayla Ham Çiçek Balı" class="add-to-cart-btn inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Sepete Ekle</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Ürün 2: Propolis Damla -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="propolis" data-title="Anadolu Saf Propolis Damla" class="product-card rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change ease-state-change hover:border-light-primary" hidden>
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrDc_YH4l7Dn2B27IX0Ur53D_4YEiSXhH1lsfdXkQxmUW9xKXAT3mtf4U8_AyIvS6yn0XUU-qfIWWXBAUyKhyb_clKmt7sivnyYV0lQkBVWNZsVRrLQIEUca_c62mv0ZxNK72Ank3IGg74Sczq4IqvpoiQR_Gb_tp9ggZE0sVmDcr34f6VW_7sBGn8WYggHtzykVqN-dyAnvsTmAlrB5oFgCpT_-WdnNfKVWKfUQKEsYixh3VWY04RG25aKa_PT7E1U" alt="Anadolu Saf Propolis Damla" class="w-full h-full object-cover" data-stitch-original-src="881e427ccf220439===../../images/product_propolis_drops.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Polifenol %30 · Suda Çözünür</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Anadolu Saf Propolis Damla</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">30 ml · Damla Şişe</p>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+              <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₺420,00</span>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-add-to-cart="Anadolu Saf Propolis Damla" class="add-to-cart-btn inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Sepete Ekle</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Ürün 3: Ham Arı Poleni -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="polen" data-title="Toroslar Ham Arı Poleni" class="product-card rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change ease-state-change hover:border-light-primary" hidden>
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCvuAre8xIwD6JWpL-rEHgsY_eeoUTrBaEIMacd0kEVrGmd13N2eXjnmyVptqwGxaJpBzY4xiGkhZ9GqO2cEfT7RtIdlJKC1-2A4ZvVKVrAQMb4tI3t_VDehzDaWe-H4kZHFuPu7__-kM8N7DuNs_XQVIxmgf75OU5AdkTVHMBUbdd5e3EeEgPAi7L4YNwzmmnPDrrLf9MCCrQXiXj0mcNaM7LVfuCpL9gr5NYQo9WMny1RpR__YXzvClZuHQ" alt="Toroslar Ham Arı Poleni" class="w-full h-full object-cover" data-stitch-original-src="cd563345a27d3fbf===../../images/product_bee_pollen.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">Protein %24 · 1.850 m</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Toroslar Ham Arı Poleni</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">250 g · Soğuk Kurutma</p>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+              <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₺310,00</span>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-add-to-cart="Toroslar Ham Arı Poleni" class="add-to-cart-btn inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Sepete Ekle</span>
+              </button>
+            </footer>
+          </article>
+
+          <!-- Ürün 4: Taze Arı Sütü & Ham Bal -->
+          <!-- COMPONENT: card-action -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" data-category="polen" data-title="Taze Arı Sütü ve Ham Bal Karışımı" class="product-card rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden flex flex-col justify-between h-full transition-colors duration-state-change ease-state-change hover:border-light-primary" hidden>
+            <div>
+              <div class="aspect-[4/3] bg-light-surface-container-low overflow-hidden border-b border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCS9G5CvMAjE0GpbTGycwI0IQxm4qpUToYVzoTnMFEsFNrTdPjzmJKIuWzWG5PfEZbvjL1zpf2dCZqQiZBe5s7Yqz_W4JC2SeHMWDDLGHaOuSSCgR8tBv4nPNTwaN3uvuldj621EblZyYm-d0sK7sFrImuiDKxNS2PiPweNFP3I35z2FW2DDzwICq418WN94vlF1wJRUp_q77Sa7TNql0Gx-H1G4_RLp-OuS8wR678ssslxUzkQQymhy4y5GEU" alt="Taze Arı Sütü ve Ham Bal Karışımı" class="w-full h-full object-cover" data-stitch-original-src="03a147b64679cd4d===../../images/product_royal_jelly.jpg">
+              </div>
+              <div class="p-gutter-md flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-md text-light-secondary tabular-nums" data-design-text-token="mono-md">10-HDA %2,1 · Soğuk Zincir</span>
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Taze Arı Sütü &amp; Ham Bal</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">190 g · Günlük Destek</p>
+              </div>
+            </div>
+            <footer class="px-gutter-md pb-gutter-md pt-gutter-sm flex items-center justify-between gap-gutter-sm border-t border-light-outline-variant">
+              <span class="font-title text-title-lg text-light-on-surface tabular-nums" data-design-text-token="title-lg">₺760,00</span>
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" data-add-to-cart="Taze Arı Sütü &amp; Ham Bal" class="add-to-cart-btn inline-flex items-center justify-center px-gutter-md py-2 rounded bg-light-primary text-light-on-primary font-label text-label-lg transition-colors duration-state-change ease-state-change hover:bg-light-primary-container">
+                <span data-design-text-token="label-lg">Sepete Ekle</span>
+              </button>
+            </footer>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Arıcılık Hikayesi ve Soğuk Hasat Standartları -->
+      <section id="hikayemiz" class="bg-light-surface-container-low border-b border-light-outline-variant">
+        <div class="w-full mx-auto px-gutter-md lg:px-section py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+                Kovandan Kavanoza Sıfır Isıl İşlem
+              </h2>
+              <p class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty" data-design-text-token="body-lg">
+                Anadolu’nun 1.400 metre üzerindeki yaylalarında gezgin arıcılarımızla birlikte çalışıyor, balın içindeki doğal enzimleri ve polen dokusunu korumak için pastörizasyon ve ince filtrasyon uygulamıyoruz.
+              </p>
+
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">34 °C</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kovan içi doğal sıcaklıkta dolum</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">%100</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Her parti için erişilebilir analiz raporu</span>
+                </div>
+                <div class="flex flex-col gap-gutter-xs">
+                  <span class="font-headline text-headline-md text-light-primary tabular-nums" data-design-text-token="headline-md">24 Saat</span>
+                  <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Soğuk zincirle hızlı kargo çıkışı</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="rounded border border-light-outline-variant bg-light-surface-container-lowest overflow-hidden">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCTXwS8N25vc222DLzqhlljxS33GWjFMOCt3uLnsU7xgNb_f9gBiGH7oThHKErV16EnIqrWtgBkJszWWtrMDi8-E2pKra2rTCDvNu83DrvRlVP_hEGhnfK1B4XzhjU9OwZmK-4tSIFk0C2bpsfRRBYEXrW_5iXVQl9WkAQUqDK9IxbEPblw2gw3RB0bA22PtDxrbnfKRoWV1VHenZ1m40xML1Wnm3yVj7hPbJUpvUICIlUqJAql44NSMA" alt="Yaylada çerçeve kontrolü yapan Türk arıcı" class="w-full aspect-[16/9] object-cover" data-stitch-original-src="5d1d49b15a351229===../../images/beekeeper_story.jpg">
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Alt Bilgi -->
+    <footer class="bg-light-surface text-light-on-surface">
+      <div class="w-full mx-auto px-gutter-md lg:px-section py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-xs">
+          <span class="font-headline text-title-lg text-light-on-surface" data-design-text-token="title-lg">Kovan &amp; Öz</span>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+            Anadolu’dan laboratuvar onaylı ham bal ve arı ürünleri.
+          </p>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-lg">
+          <a href="#vitrin" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Ham Ballar</a>
+          <a href="#analiz" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Analiz Raporları</a>
+          <a href="#hikayemiz" class="font-label text-label-md text-light-on-surface-variant hover:text-light-on-surface" data-design-text-token="label-md">Arıcılarımız</a>
+          <span class="font-label text-label-md text-light-on-surface-variant tabular-nums" data-design-text-token="label-md">© 2026 Kovan &amp; Öz</span>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Sepet Bildirim Çubuğu -->
+    <div id="cart-toast" hidden role="status" class="fixed top-24 right-6 z-40 rounded border border-light-primary bg-light-primary text-light-on-primary px-gutter-lg py-3 flex items-center gap-gutter-sm">
+      <span class="material-symbols-outlined text-title-md" aria-hidden="true">check_circle</span>
+      <span id="cart-toast-text" class="font-label text-label-lg" data-design-text-token="label-lg">Ürün sepete eklendi</span>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      var cartCount = 2;
+      var countEl = document.getElementById('cart-count-text');
+      var cartBtn = document.getElementById('cart-button');
+      var toast = document.getElementById('cart-toast');
+      var toastText = document.getElementById('cart-toast-text');
+      var toastTimer = null;
+
+      document.querySelectorAll('.add-to-cart-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          cartCount += 1;
+          countEl.textContent = String(cartCount);
+          cartBtn.setAttribute('aria-label', 'Sepet, ' + cartCount + ' ürün');
+          var productName = btn.getAttribute('data-add-to-cart') || 'Ürün';
+          toastText.textContent = productName + ' sepete eklendi';
+          toast.removeAttribute('hidden');
+          if (toastTimer) clearTimeout(toastTimer);
+          toastTimer = setTimeout(function () {
+            toast.setAttribute('hidden', '');
+          }, 2600);
+        });
+      });
+
+      var chips = document.querySelectorAll('.filter-chip');
+      var cards = document.querySelectorAll('.product-card');
+      var countLabel = document.getElementById('product-count-label');
+      var searchInput = document.getElementById('search-input-01');
+      var searchForm = document.getElementById('hero-search-form');
+      var activeFilter = 'all';
+
+      function applyFilters() {
+        var query = (searchInput.value || '').trim().toLowerCase();
+        var visible = 0;
+        cards.forEach(function (card) {
+          var cat = card.getAttribute('data-category');
+          var title = (card.getAttribute('data-title') || '').toLowerCase();
+          var matchesCat = activeFilter === 'all' || cat === activeFilter;
+          var matchesQuery = !query || title.indexOf(query) !== -1 || cat.indexOf(query) !== -1;
+          if (matchesCat && matchesQuery) {
+            card.removeAttribute('hidden');
+            visible += 1;
+          } else {
+            card.setAttribute('hidden', '');
+          }
+        });
+        countLabel.textContent = visible + ' ürün gösteriliyor';
+      }
+
+      chips.forEach(function (chip) {
+        chip.addEventListener('click', function () {
+          activeFilter = chip.getAttribute('data-filter') || 'all';
+          chips.forEach(function (c) {
+            c.classList.remove('bg-light-surface-container-lowest', 'text-light-on-surface');
+            c.classList.add('border', 'border-light-on-primary/30', 'text-light-on-primary');
+          });
+          chip.classList.remove('border', 'border-light-on-primary/30', 'text-light-on-primary');
+          chip.classList.add('bg-light-surface-container-lowest', 'text-light-on-surface');
+          applyFilters();
+        });
+      });
+
+      searchForm.addEventListener('submit', function (e) {
+        e.preventDefault();
+        applyFilters();
+        document.getElementById('vitrin').scrollIntoView({ behavior: 'smooth' });
+      });
+
+      searchInput.addEventListener('input', applyFilters);
+    })();
+  </script>
+
+
+<span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;" data-ruffle-polyfilled></iframe><iframe data-snapdom-internal aria-hidden="true" style="position: absolute; left: -9999px; top: 0px; width: 0px; height: 0px; border: 0px; visibility: hidden; pointer-events: none;" data-ruffle-polyfilled></iframe><span id="PING_CONTENT_PUSH_NOTIFICATION" style="display: none;"></span></body></html>
