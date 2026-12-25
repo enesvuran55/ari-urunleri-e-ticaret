@@ -92,13 +92,16 @@ export function updateDocumentMeta(
   setMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
   setMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
 
+  const canonicalUrl = `${window.location.origin}${window.location.pathname}`;
+  setMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+
   let canonical = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
   if (!canonical) {
     canonical = document.createElement('link');
     canonical.setAttribute('rel', 'canonical');
     document.head.appendChild(canonical);
   }
-  canonical.setAttribute('href', `${window.location.origin}${window.location.pathname}`);
+  canonical.setAttribute('href', canonicalUrl);
 
   const scriptId = 'kovan-oz-jsonld';
   const existingScript = document.getElementById(scriptId);
